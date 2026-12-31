@@ -1,0 +1,10 @@
+## Interface: 38002
+## Title: |cffd9b45c大锤语音提醒|r
+## Notes: 自带中文语音的技能与状态提醒，独立运行
+## Notes-zhCN: 自带中文语音的技能与状态提醒。/dc 打开设置
+## Version: 1.0.3
+## SavedVariables: VoiceRemindDB
+
+VoiceRemindTable.lua
+VoiceRemindCommon.lua
+VoiceRemind.lua
